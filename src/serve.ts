@@ -41,8 +41,3 @@ app.post('/alunos', (req: Request, res: Response) => {
 app.listen(PORTA, () => {
   console.log(`Servidor em http://localhost:${PORTA}/cadastro.html`);
 });
-
-
-
-
-
